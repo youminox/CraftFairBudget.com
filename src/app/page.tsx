@@ -8,7 +8,25 @@ import { CLUSTERS, SITE_DOMAIN, SITE_URL } from "@/lib/site";
 
 export default function HomePage() {
   const allArticles = getAllArticleIndex();
-  const gearReviews = allArticles.filter((a) => a.type === "transactional").slice(0, 6);
+  const featuredClusters = [
+    "canopy-tents",
+    "folding-tables",
+    "display-stands",
+    "transport-carts",
+    "gridwall-displays",
+    "booth-weights-weather",
+  ];
+  const gearReviews = featuredClusters
+    .map((c) => allArticles.find((a) => a.type === "transactional" && a.cluster === c && a.image))
+    .filter((a): a is NonNullable<typeof a> => Boolean(a));
+  if (gearReviews.length < 6) {
+    for (const a of allArticles) {
+      if (a.type === "transactional" && a.image && !gearReviews.some((g) => g.slug === a.slug)) {
+        gearReviews.push(a);
+        if (gearReviews.length >= 6) break;
+      }
+    }
+  }
   const vendorGuides = allArticles.filter((a) => a.type === "informational").slice(0, 6);
 
   const webAppLd = {
@@ -169,32 +187,90 @@ export default function HomePage() {
         </div>
       </section>
 
-      {/* Latest Articles Preview (if generated) */}
-      {(gearReviews.length > 0 || vendorGuides.length > 0) && (
-        <section className="my-12 grid gap-8 md:grid-cols-2">
-          <div className="rounded-3xl border border-[#e5dfd3] bg-white p-6">
-            <h2 className="font-display text-xl font-bold text-[#171a1c]">Latest Booth Gear Comparisons</h2>
-            <ul className="mt-4 space-y-3">
-              {gearReviews.map((a) => (
-                <li key={a.slug} className="border-b border-[#f0ebe1] pb-2.5 last:border-0">
-                  <Link href={`/${a.slug}/`} className="text-sm font-semibold text-[#173a2c] hover:text-[#c85a2b]">
-                    {a.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+      {/* Featured Transactional Booth Gear Comparisons with Photos */}
+      {gearReviews.length > 0 && (
+        <section data-reveal className="my-12">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#c85a2b]">
+                Visual Gear Comparisons
+              </span>
+              <h2 className="font-display mt-1 text-2xl font-bold text-[#171a1c] sm:text-3xl">
+                Featured Craft Fair Gear Reviews
+              </h2>
+            </div>
+            <Link href="/gear/" className="text-sm font-semibold text-[#173a2c] hover:underline">
+              Explore all 700 reviews →
+            </Link>
           </div>
-          <div className="rounded-3xl border border-[#e5dfd3] bg-white p-6">
-            <h2 className="font-display text-xl font-bold text-[#171a1c]">Latest Profit &amp; Strategy Guides</h2>
-            <ul className="mt-4 space-y-3">
-              {vendorGuides.map((a) => (
-                <li key={a.slug} className="border-b border-[#f0ebe1] pb-2.5 last:border-0">
-                  <Link href={`/${a.slug}/`} className="text-sm font-semibold text-[#173a2c] hover:text-[#c85a2b]">
-                    {a.title}
-                  </Link>
-                </li>
-              ))}
-            </ul>
+          <div className="mt-6 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {gearReviews.map((a) => (
+              <Link
+                key={a.slug}
+                href={`/${a.slug}/`}
+                className="group overflow-hidden rounded-2xl border border-[#e5dfd3] bg-white shadow-sm hover:border-[#173a2c] transition-colors flex flex-col"
+              >
+                {a.image && (
+                  <div className="overflow-hidden bg-[#f2eee6]">
+                    <img
+                      src={a.image}
+                      alt={a.title}
+                      width={960}
+                      height={640}
+                      loading="lazy"
+                      className="aspect-[3/2] w-full object-cover group-hover:scale-[1.03] transition-transform duration-300"
+                    />
+                  </div>
+                )}
+                <div className="flex flex-1 flex-col justify-between p-5">
+                  <div>
+                    <span className="text-[11px] font-semibold uppercase tracking-wider text-[#c85a2b]">
+                      {a.cluster.replace(/-/g, " ")}
+                    </span>
+                    <h3 className="font-display mt-1.5 text-lg font-bold text-[#171a1c] group-hover:text-[#173a2c]">
+                      {a.title}
+                    </h3>
+                    <p className="mt-2 line-clamp-2 text-xs text-[#52595f]">{a.metaDescription}</p>
+                  </div>
+                  <span className="mt-4 inline-block text-xs font-semibold text-[#173a2c]">
+                    Read Comparison →
+                  </span>
+                </div>
+              </Link>
+            ))}
+          </div>
+        </section>
+      )}
+
+      {/* Latest Informational Guides (Text-only, zero images) */}
+      {vendorGuides.length > 0 && (
+        <section className="my-12 rounded-3xl border border-[#e5dfd3] bg-white p-6 sm:p-8">
+          <div className="flex flex-wrap items-end justify-between gap-4">
+            <div>
+              <span className="text-xs font-semibold uppercase tracking-wider text-[#173a2c]">
+                Vendor Profit Math
+              </span>
+              <h2 className="font-display mt-1 text-2xl font-bold text-[#171a1c]">
+                Latest Profit &amp; Strategy Guides
+              </h2>
+            </div>
+            <Link href="/guides/" className="text-sm font-semibold text-[#173a2c] hover:underline">
+              View all 100 guides →
+            </Link>
+          </div>
+          <div className="mt-5 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+            {vendorGuides.map((a) => (
+              <Link
+                key={a.slug}
+                href={`/${a.slug}/`}
+                className="rounded-xl border border-[#e5dfd3] bg-[#faf8f4] p-4 hover:border-[#173a2c] transition-colors"
+              >
+                <span className="text-[11px] font-semibold uppercase tracking-wider text-[#52595f]">
+                  {a.cluster.replace(/-/g, " ")}
+                </span>
+                <p className="mt-1 text-sm font-bold text-[#171a1c]">{a.title}</p>
+              </Link>
+            ))}
           </div>
         </section>
       )}
