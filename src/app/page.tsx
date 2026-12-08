@@ -1,7 +1,6 @@
 import Link from "next/link";
 import CraftFairCalculator from "@/components/CraftFairCalculator";
 import AmazonProductCard from "@/components/AmazonProductCard";
-import AdSenseSlot from "@/components/AdSenseSlot";
 import { CLUSTER_GEAR_DEFAULTS } from "@/lib/amazon";
 import { getAllArticleIndex } from "@/lib/articles";
 import { CLUSTERS, SITE_DOMAIN, SITE_URL } from "@/lib/site";
@@ -96,8 +95,6 @@ export default function HomePage() {
       <div className="mt-10">
         <CraftFairCalculator />
       </div>
-
-      <AdSenseSlot />
 
       {/* Scroll Story: 3-Step Fair Evaluation */}
       <section data-reveal className="my-12 rounded-3xl border border-[#e5dfd3] bg-white p-6 shadow-sm sm:p-10">

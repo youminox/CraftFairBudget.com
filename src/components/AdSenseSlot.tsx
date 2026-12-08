@@ -1,6 +1,6 @@
 "use client";
 
-import { useEffect } from "react";
+import { useEffect, useRef } from "react";
 import { ADSENSE_CLIENT } from "@/lib/site";
 
 declare global {
@@ -10,7 +10,7 @@ declare global {
 }
 
 export default function AdSenseSlot({
-  slot = "auto",
+  slot = "",
   format = "auto",
   className = "",
 }: {
@@ -18,20 +18,26 @@ export default function AdSenseSlot({
   format?: string;
   className?: string;
 }) {
+  const hasValidSlot = /^\d+$/.test(slot);
+  const pushed = useRef(false);
+
   useEffect(() => {
+    if (!hasValidSlot || pushed.current) return;
     try {
       (window.adsbygoogle = window.adsbygoogle || []).push({});
+      pushed.current = true;
     } catch {
       // AdSense script not ready or blocked
     }
-  }, []);
+  }, [hasValidSlot]);
+
+  if (!hasValidSlot) return null;
 
   return (
-    <div className={`my-6 overflow-hidden rounded-xl border border-[#e5dfd3] bg-[#f7f4ed] p-2 text-center ${className}`}>
-      <p className="mb-1 text-[10px] uppercase tracking-wider text-[#7a8288]">Advertisement</p>
+    <div className={`my-6 overflow-hidden text-center ${className}`} aria-label="Advertisement">
       <ins
         className="adsbygoogle block"
-        style={{ display: "block", minHeight: "90px" }}
+        style={{ display: "block" }}
         data-ad-client={ADSENSE_CLIENT}
         data-ad-slot={slot}
         data-ad-format={format}

@@ -4,7 +4,6 @@ import { CLUSTER_GEAR_DEFAULTS } from "@/lib/amazon";
 import { getClusterById, SITE_DOMAIN, SITE_URL } from "@/lib/site";
 import AmazonProductCard from "@/components/AmazonProductCard";
 import AmazonButton from "@/components/AmazonButton";
-import AdSenseSlot from "@/components/AdSenseSlot";
 
 export default function ArticleLayout({
   article,
@@ -178,8 +177,6 @@ export default function ArticleLayout({
           </div>
         </section>
       )}
-
-      <AdSenseSlot />
 
       {/* Transactional Product Reviews */}
       {isTransactional && article.products && article.products.length > 0 && (
