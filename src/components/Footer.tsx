@@ -45,6 +45,7 @@ export default function Footer() {
               <li><Link href="/terms-of-service/" className="hover:text-white">Terms of Service</Link></li>
               <li><Link href="/affiliate-disclosure/" className="hover:text-white">Amazon Affiliate Disclosure</Link></li>
               <li><Link href="/legal-notice/" className="hover:text-white">Legal Notice</Link></li>
+              <li><Link href="/carlos-eden-lingan-borja/" className="hover:text-white">Site Owner &amp; Publisher</Link></li>
               <li><Link href="/contact/" className="hover:text-white">Contact</Link></li>
             </ul>
           </div>
@@ -52,7 +53,14 @@ export default function Footer() {
 
         <div className="mt-10 flex flex-col items-start justify-between gap-4 border-t border-[#264d3d] pt-6 text-xs text-[#9cb0a6] sm:flex-row sm:items-center">
           <p>
-            © {new Date().getFullYear()} {SITE_DOMAIN} — Operated by {LEGAL_OWNER.name}, {LEGAL_OWNER.location}.
+            © {new Date().getFullYear()} {SITE_DOMAIN}. This website is owned by{" "}
+            <Link
+              href="/carlos-eden-lingan-borja/"
+              className="font-semibold text-white underline decoration-[#c85a2b] underline-offset-4 hover:text-[#fdf1eb]"
+            >
+              CARLOS EDEN LINGAN BORJA
+            </Link>
+            .
           </p>
           <p>
             Contact: <a href={`mailto:${LEGAL_OWNER.email}`} className="underline hover:text-white">{LEGAL_OWNER.email}</a>
