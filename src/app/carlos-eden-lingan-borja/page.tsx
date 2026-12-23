@@ -5,18 +5,19 @@ import { LEGAL_OWNER, SITE_DOMAIN, SITE_NAME, SITE_URL } from "@/lib/site";
 const PAGE_URL = `${SITE_URL}/carlos-eden-lingan-borja/`;
 
 export const metadata: Metadata = {
-  title: "Carlos Eden Lingan Borja (Charlie Lingan) — Owner & Publisher",
+  title:
+    "Carlos Eden Lingan Borja (Charlie Lingan) — Owner of CraftFairBudget.com",
   description:
-    "Official ownership disclosure, editorial mission, business trajectory, and direct contact for CraftFairBudget.com, owned and directed by Carlos Eden Lingan Borja (Charlie Lingan).",
+    "Official ownership record, craft fair editorial mission, business background, and direct contact email for CraftFairBudget.com, published by Carlos Eden Lingan Borja (Charlie Lingan).",
   alternates: {
     canonical: PAGE_URL,
   },
   openGraph: {
     type: "profile",
     url: PAGE_URL,
-    title: `Carlos Eden Lingan Borja — Owner of ${SITE_DOMAIN}`,
+    title: `Carlos Eden Lingan Borja — Owner & Publisher of ${SITE_DOMAIN}`,
     description:
-      "Meet Carlos Eden Lingan Borja (Charlie Lingan), founder, legal owner, and editorial director of CraftFairBudget.com.",
+      "Ownership transparency, booth gear editorial standards, and business credentials for Carlos Eden Lingan Borja (Charlie Lingan) at CraftFairBudget.com.",
     siteName: SITE_DOMAIN,
   },
 };
@@ -28,7 +29,7 @@ const profileSchema = {
   url: PAGE_URL,
   name: `Carlos Eden Lingan Borja — Owner & Publisher of ${SITE_DOMAIN}`,
   description:
-    "Official ownership and editorial accountability page for CraftFairBudget.com, published by Carlos Eden Lingan Borja (Charlie Lingan).",
+    "Official ownership and editorial accountability page for CraftFairBudget.com, owned and directed by Carlos Eden Lingan Borja (Charlie Lingan).",
   mainEntity: {
     "@type": "Person",
     name: "Carlos Eden Lingan Borja",
@@ -38,10 +39,10 @@ const profileSchema = {
     sameAs: ["https://charlielingan.com"],
     jobTitle: "Founder, Legal Owner & Editorial Director",
     knowsAbout: [
-      "Craft Fair Break-Even Economics",
-      "Small Business Unit Margin Analysis",
-      "Pop-Up Booth Merchandising Equipment",
-      "Digital Publishing and Product Research",
+      "US Craft Fair Break-Even Economics",
+      "Artisan Market Booth Budgeting",
+      "10x10 Canopy Tents & Folding Table Specs",
+      "Independent Digital Publishing",
     ],
     affiliation: [
       { "@type": "Organization", name: "You Minox" },
@@ -63,10 +64,10 @@ export default function OwnerPage() {
       <section className="overflow-hidden rounded-3xl border border-[#264d3d] bg-[#142e24] p-7 text-[#f5f2eb] shadow-md sm:p-11">
         <div className="flex flex-wrap items-center gap-3">
           <span className="inline-flex items-center rounded-full bg-[#c85a2b] px-3.5 py-1 text-xs font-semibold uppercase tracking-wider text-white">
-            Official Owner &amp; Publisher
+            CraftFairBudget.com Ownership
           </span>
           <span className="inline-flex items-center rounded-full border border-[#32614f] bg-[#1c3e31] px-3.5 py-1 text-xs font-medium text-[#d5e0da]">
-            E-E-A-T &amp; Legal Transparency
+            E-E-A-T · AdSense · Amazon Associates
           </span>
         </div>
 
@@ -74,19 +75,21 @@ export default function OwnerPage() {
           CARLOS EDEN LINGAN BORJA
         </h1>
         <p className="mt-2 text-lg font-medium text-[#f2c5b0] sm:text-xl">
-          Better known as Charlie Lingan — Founder, Legal Owner &amp; Editorial Director of{" "}
-          {SITE_DOMAIN}
+          Widely known as Charlie Lingan — Creator, Owner &amp; Editor Leading{" "}
+          {SITE_DOMAIN}&apos;s Craft Fair Calculators &amp; Booth Gear Guides
         </p>
         <p className="mt-5 max-w-3xl text-base leading-relaxed text-[#d6e0db]">
-          In full commitment to transparency with our readers, advertisers, and retail partners,{" "}
-          <strong className="text-white">{SITE_DOMAIN}</strong> is legally owned, operated, and
-          editorially directed by{" "}
+          To give weekend makers, event organizers, and advertising partners
+          complete clarity over who publishes this resource,{" "}
+          <strong className="text-white">{SITE_DOMAIN}</strong> is legally owned
+          and editorially directed by{" "}
           <strong className="text-white">
             CARLOS EDEN LINGAN BORJA, better known as Charlie Lingan
           </strong>
-          . This page documents who stands behind our US craft fair calculators, booth gear
-          benchmarks, and editorial standards in accordance with Google E-E-A-T guidelines, Google
-          AdSense policies, and the Amazon Associates Operating Agreement.
+          . Every break-even formula, booth equipment comparison, and disclosure
+          on this site is maintained under Google E-E-A-T standards, Google
+          AdSense publisher requirements, and the Amazon Associates Operating
+          Agreement.
         </p>
       </section>
 
@@ -96,97 +99,116 @@ export default function OwnerPage() {
         <div className="space-y-8 lg:col-span-8">
           <article className="rounded-3xl border border-[#e5dfd3] bg-white p-6 shadow-sm sm:p-9">
             <p className="text-xs font-semibold uppercase tracking-wider text-[#c85a2b]">
-              Why This Project Exists
+              Built for US Craft Vendors
             </p>
             <h2 className="font-display mt-2 text-2xl font-bold text-[#171a1c] sm:text-3xl">
-              Clear Break-Even Math &amp; Honest Booth Gear Analysis for Independent Makers
+              Why CraftFairBudget.com Pairs Booth Break-Even Math With Honest
+              Vendor Gear Reviews
             </h2>
             <div className="mt-5 space-y-4 text-base leading-relaxed text-[#3e4449]">
               <p>
-                Selling handmade ceramics, jewelry, candles, woodwork, or art prints at weekend
-                markets across the United States requires far more than creative talent. Before an
-                artisan even makes their first sale, real cash goes toward jury fees, 10x10 booth
-                rentals, fuel, packaging, Square processing percentages, and reliable display
-                equipment. Too many vendors commit to an event without knowing the exact number of
-                units they need to sell just to break even.
+                Preparing for a juried art show or local makers market in the
+                United States involves real upfront risk before a single shopper
+                walks into your tent. Booth space rentals, card processing fees,
+                packaging supplies, mileage, and durable display hardware can
+                quietly erase a weekend&apos;s profit when vendors guess their
+                margins instead of running the numbers first.
               </p>
               <p>
-                {SITE_NAME} was created to eliminate that financial blind spot. Every calculator
-                formula and gear comparison on this platform focuses on practical vendor economics:
-                comparing wind-rated pop-up canopies, folding table weight capacities, collapsible
-                all-terrain wagons, tiered risers, and cast-iron leg weights using verifiable
-                specifications rather than recycled marketing blurbs.
+                {SITE_NAME} was launched to give independent makers a reliable
+                planning edge. Alongside our free US craft fair break-even
+                calculator, we evaluate practical booth essentials—10x10 canopy
+                tents, folding tables, tiered display risers, collapsible
+                transport wagons, and canopy leg weights—based on load ratings,
+                setup speed, and real-world durability rather than brand hype.
               </p>
               <p>
-                Our goal is straightforward: save independent makers money and setup headaches by
-                pairing transparent profit math with realistic equipment tradeoffs so every dollar
-                spent on a booth setup earns its keep across multiple fair seasons.
+                Our focus is saving small-batch creators both money and load-in
+                stress so every show fee and piece of booth equipment contributes
+                to repeatable, profitable market weekends.
               </p>
             </div>
           </article>
 
           <article className="rounded-3xl border border-[#e5dfd3] bg-white p-6 shadow-sm sm:p-9">
             <p className="text-xs font-semibold uppercase tracking-wider text-[#173a2c]">
-              Editorial Accountability &amp; Monetization Standards
+              Publisher Accountability
             </p>
             <h2 className="font-display mt-2 text-2xl font-bold text-[#171a1c]">
-              How We Keep Reviews Independent &amp; Transparent
+              CraftFairBudget.com Monetization Safeguards: AdSense, Amazon
+              Associates &amp; E-E-A-T
             </h2>
             <div className="mt-5 grid gap-4 sm:grid-cols-2">
               <div className="rounded-2xl border border-[#e5dfd3] bg-[#faf8f4] p-5">
-                <h3 className="font-semibold text-[#171a1c]">Google AdSense Compliance</h3>
+                <h3 className="font-semibold text-[#171a1c]">
+                  Google AdSense Transparency
+                </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#52595f]">
-                  Display advertising helps keep our break-even calculator and strategy guides free
-                  for every vendor. Advertising slots never dictate which booth gear earns our top
-                  recommendation.
+                  Ad placements keep our craft fair profit calculators and
+                  vendor strategy worksheets open to everyone without paywalls,
+                  while editorial rankings remain strictly independent of
+                  advertising revenue.
                 </p>
               </div>
               <div className="rounded-2xl border border-[#e5dfd3] bg-[#faf8f4] p-5">
-                <h3 className="font-semibold text-[#171a1c]">Amazon Associates Disclosure</h3>
+                <h3 className="font-semibold text-[#171a1c]">
+                  Amazon Associates Operating Agreement
+                </h3>
                 <p className="mt-2 text-sm leading-relaxed text-[#52595f]">
-                  We operate in strict compliance with the Amazon Associates Operating Agreement.
-                  Qualifying clicks may generate a referral commission at zero added cost to the
-                  buyer, without altering our spec-based scoring.
+                  Outbound gear links on {SITE_DOMAIN} follow the Amazon
+                  Associates Operating Agreement. Qualifying purchases may earn
+                  a small referral commission at no extra charge to the vendor
+                  buying equipment.
                 </p>
               </div>
             </div>
             <p className="mt-5 text-sm leading-relaxed text-[#52595f]">
-              Review our complete{" "}
-              <Link href="/affiliate-disclosure/" className="font-medium text-[#173a2c] underline">
+              You can verify our operational policies at any time in our{" "}
+              <Link
+                href="/affiliate-disclosure/"
+                className="font-medium text-[#173a2c] underline"
+              >
                 Amazon Affiliate Disclosure
               </Link>
               ,{" "}
-              <Link href="/legal-notice/" className="font-medium text-[#173a2c] underline">
+              <Link
+                href="/legal-notice/"
+                className="font-medium text-[#173a2c] underline"
+              >
                 Legal Notice
               </Link>
               , and{" "}
-              <Link href="/privacy-policy/" className="font-medium text-[#173a2c] underline">
+              <Link
+                href="/privacy-policy/"
+                className="font-medium text-[#173a2c] underline"
+              >
                 Privacy Policy
-              </Link>{" "}
-              for full operational details.
+              </Link>
+              .
             </p>
           </article>
 
           {/* Official Personal Website Box — Single Dofollow External Link */}
           <article className="rounded-3xl border border-[#e5dfd3] bg-[#fdf1eb] p-6 shadow-sm sm:p-9">
             <p className="text-xs font-semibold uppercase tracking-wider text-[#c85a2b]">
-              Verified Author Hub
+              Official Founder Reference
             </p>
             <h2 className="font-display mt-2 text-2xl font-bold text-[#171a1c]">
-              Learn More About the Founder
+              Explore Charlie Lingan Beyond CraftFairBudget.com
             </h2>
             <p className="mt-4 text-base leading-relaxed text-[#3e4449]">
-              Readers, craft fair organizers, and commercial partners who wish to explore the wider
-              portfolio of independent web utilities, editorial guides, and digital ventures led by
-              Carlos Eden Lingan Borja can visit the official personal portal of{" "}
+              Makers, market coordinators, and business partners interested in
+              seeing the broader portfolio of specialized calculators, niche
+              buying guides, and digital brands directed by Carlos Eden Lingan
+              Borja can visit the official website of{" "}
               <a
                 href="https://charlielingan.com"
                 className="font-semibold text-[#173a2c] underline decoration-[#c85a2b] decoration-2 underline-offset-4 hover:text-[#c85a2b]"
               >
                 Charlie Lingan
               </a>
-              , where his active digital projects, publishing philosophy, and entrepreneurial
-              background are documented directly.
+              , where his publishing initiatives and entrepreneurial profile are
+              maintained directly.
             </p>
           </article>
         </div>
@@ -199,34 +221,36 @@ export default function OwnerPage() {
               Business Trajectory
             </span>
             <h2 className="font-display mt-3 text-xl font-bold text-[#171a1c]">
-              Entrepreneurial Credentials
+              Founder Track Record Behind CraftFairBudget.com
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#52595f]">
-              Charlie Lingan is a digital entrepreneur and founder focused on building useful
-              specialized web properties and established commercial brands. His track record spans
-              digital product strategy, ecommerce operations, and service-driven ventures.
+              Charlie Lingan is a digital entrepreneur and brand builder who
+              applies real small-business unit economics to every utility site
+              he publishes. His commercial background spans established ventures
+              across digital publishing, consumer branding, and corporate
+              services:
             </p>
 
             <div className="mt-5 space-y-3 border-t border-[#e5dfd3] pt-5">
               <p className="text-xs font-semibold uppercase tracking-wider text-[#52595f]">
-                Associated Brands &amp; Ventures
+                Established Brand References
               </p>
               <div className="rounded-2xl border border-[#e5dfd3] bg-[#faf8f4] px-4 py-3">
                 <p className="font-semibold text-[#171a1c]">You Minox</p>
                 <p className="text-xs text-[#52595f]">
-                  Digital venture &amp; online publishing ecosystem
+                  Digital publishing infrastructure and specialized web tools
                 </p>
               </div>
               <div className="rounded-2xl border border-[#e5dfd3] bg-[#faf8f4] px-4 py-3">
                 <p className="font-semibold text-[#171a1c]">Venzzio</p>
                 <p className="text-xs text-[#52595f]">
-                  Established commercial brand &amp; market operations
+                  Brand development and product positioning operations
                 </p>
               </div>
               <div className="rounded-2xl border border-[#e5dfd3] bg-[#faf8f4] px-4 py-3">
                 <p className="font-semibold text-[#171a1c]">Proflimsa</p>
                 <p className="text-xs text-[#52595f]">
-                  Consolidated corporate business reference
+                  Established commercial operations and service standards
                 </p>
               </div>
             </div>
@@ -238,15 +262,17 @@ export default function OwnerPage() {
               Direct Official Contact
             </p>
             <h2 className="font-display mt-2 text-xl font-bold text-white">
-              Reach the Owner &amp; Editorial Desk
+              Direct CraftFairBudget.com Editorial &amp; Commercial Desk
             </h2>
             <p className="mt-3 text-sm leading-relaxed text-[#d6e0db]">
-              Have a question about our craft fair break-even formulas, spotted a product spec
-              update, or want to discuss a commercial inquiry or editorial correction? Write
-              directly to our official mailbox:
+              Need to flag a changed booth gear spec, request a new craft fair
+              calculator feature, or send a commercial inquiry straight to
+              CARLOS EDEN LINGAN BORJA? Reach us at our official email address:
             </p>
             <div className="mt-5 rounded-2xl bg-[#0f291e] p-4">
-              <p className="text-xs uppercase tracking-wider text-[#9cb0a6]">Official Email</p>
+              <p className="text-xs uppercase tracking-wider text-[#9cb0a6]">
+                Official Contact Email
+              </p>
               <a
                 href="mailto:info@charlielingan.com"
                 className="mt-1 inline-block break-all text-base font-semibold text-white underline decoration-[#c85a2b] underline-offset-4 hover:text-[#fdf1eb]"
@@ -257,15 +283,21 @@ export default function OwnerPage() {
             <dl className="mt-5 space-y-2 border-t border-[#264d3d] pt-4 text-xs text-[#c6d1cb]">
               <div className="flex justify-between gap-2">
                 <dt className="text-[#9cb0a6]">Legal Owner</dt>
-                <dd className="text-right font-medium text-white">{LEGAL_OWNER.name}</dd>
+                <dd className="text-right font-medium text-white">
+                  {LEGAL_OWNER.name}
+                </dd>
               </div>
               <div className="flex justify-between gap-2">
                 <dt className="text-[#9cb0a6]">Known As</dt>
-                <dd className="text-right font-medium text-white">Charlie Lingan</dd>
+                <dd className="text-right font-medium text-white">
+                  Charlie Lingan
+                </dd>
               </div>
               <div className="flex justify-between gap-2">
                 <dt className="text-[#9cb0a6]">Base</dt>
-                <dd className="text-right font-medium text-white">{LEGAL_OWNER.location}</dd>
+                <dd className="text-right font-medium text-white">
+                  {LEGAL_OWNER.location}
+                </dd>
               </div>
             </dl>
           </div>
